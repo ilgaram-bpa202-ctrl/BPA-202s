@@ -1,0 +1,14 @@
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.AssemblyInfoInputs.cache
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.AssemblyInfo.cs
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.csproj.CoreCompileInputs.cache
+C:\Users\I novbe\source\repos\Methods\Methods\bin\Debug\net8.0\Methods.exe
+C:\Users\I novbe\source\repos\Methods\Methods\bin\Debug\net8.0\Methods.deps.json
+C:\Users\I novbe\source\repos\Methods\Methods\bin\Debug\net8.0\Methods.runtimeconfig.json
+C:\Users\I novbe\source\repos\Methods\Methods\bin\Debug\net8.0\Methods.dll
+C:\Users\I novbe\source\repos\Methods\Methods\bin\Debug\net8.0\Methods.pdb
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.dll
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\refint\Methods.dll
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.pdb
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\Methods.genruntimeconfig.cache
+C:\Users\I novbe\source\repos\Methods\Methods\obj\Debug\net8.0\ref\Methods.dll
